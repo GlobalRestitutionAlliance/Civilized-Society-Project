@@ -1,0 +1,928 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+spec_id: BIOTA-LIVING-BASELINE-ROUNDTABLE-V1.0
+spec_version: 1.0.0
+created_at: '2027-01-01T01:56:00-05:00'
+status: ROUNDTABLE_READY_RELEASE_CANDIDATE
+lineage:
+  supersedes: BIOTA-LIVING-BASELINE-ROUNDTABLE-V0.1
+  hardening_pass_completed: Independent first-principles adversarial synthesis & pre-mortem patching (completed
+    directly per user directive after Codex usage-limit gate).
+source_catalyst:
+  platform: tiktok
+  creator_handle: '@universalshelter'
+  channel: actum
+  video_id: '7725330680778935565'
+  title: your shelter deserves to be free.
+  upload_date: '2026-12-31'
+  duration_seconds: 40
+  url: https://www.tiktok.com/@universalshelter/video/7725330680778935565?is_from_webapp=1&sender_device=pc
+  syllogism:
+    premise_1: No living being consents to entering existence.
+    premise_2: Basic biophysical needs are mandatory and non-optional to sustain life.
+    premise_3: When access to mandatory survival inputs is enclosed by third parties behind transactional
+      toll-gates, living beings are forced to rent back their own right to remain alive.
+    core_ethos: When existence is universal, but the ability to sustain it is not, civilization suffers
+      a critical structural failure.
+naming_architecture:
+  flagship_primary:
+    name: The Living Baseline
+    companion_upper_bound: The Biosphere Canopy
+    tagline: Nobody should have to rent their right to stay alive.
+    kitchen_table_pitch: None of us asked to be born, yet every living thing needs safe shelter, clean
+      water, real nourishment, and a healthy environment just to keep breathing. The Living Baseline makes
+      life's essentials an unbreakable floor inside Earth's ecological canopy—so humanity builds, creates,
+      and excels out of shared pride rather than fear of ruin.
+  candidates_for_round5_testing:
+  - rank: 1
+    name: The Living Baseline
+    tagline: Nobody should have to rent their right to stay alive.
+    register: universal_neutral_engineering_and_ecological
+  - rank: 2
+    name: The First-Breath Standard
+    tagline: From your first breath, life's essentials are honored—never tolled.
+    register: visceral_public_storytelling
+  - rank: 3
+    name: The Life-First Floor
+    tagline: Build as high as you want—nobody falls through the floor.
+    register: concrete_architectural_freedom
+  - rank: 4
+    name: The Shared Habitat Pact
+    tagline: Earth is a living home, not a tollbooth.
+    register: biocentric_charter_subtitle
+  - rank: 5
+    name: The Unrented Life Standard
+    tagline: Existence is not a subscription.
+    register: viral_campaign_hook
+  everyday_objection_playbook:
+  - id: OBJ-01
+    objection: Won't lazy people coast off my hard work?
+    reframe: Survival is never weaponized, just like fire crews don't inspect ledgers before saving a
+      home; everything above the survival floor—craft studios, travel, advanced tools, mentorship honor,
+      and stewardship trust—still rewards showing up and building mastery.
+  - id: OBJ-02
+    objection: Who pays for all this?
+    reframe: Shelter, water, food, and clean energy come from sunlight, soil, timber, engineering, and
+      human skill—not paper symbols; removing artificial scarcity, middleman friction, planned obsolescence,
+      and stress-illness unlocks real physical surplus inside Earth's limits.
+  - id: OBJ-03
+    objection: Does a committee control my home and private life?
+    reframe: Private home sanctuary, personal creativity, relationships, and free relocation are strictly
+      untouchable; shared stewardship governs only shared life-support infrastructure like watersheds,
+      energy grids, topsoil, and open knowledge.
+  - id: OBJ-04
+    objection: Are you putting ecosystems ahead of my children?
+    reframe: Clean watersheds, living soil, and intact pollinators are literally what keep children fed,
+      hydrated, and breathing; protecting ecological integrity first keeps the vessel intact so every
+      passenger survives.
+  - id: OBJ-05
+    objection: What happens during a real drought or catastrophe?
+    reframe: Every bioregion maintains audited multi-year physical reserves; during real shocks, non-essential
+      luxury pauses equally across everyone with zero elite exemption while neighboring bioregions route
+      surplus to the vulnerable.
+  - id: OBJ-06
+    objection: Isn't human nature too greedy and corrupt?
+    reframe: Predatory personalities appear in every population, so BIOTA never relies on blind goodwill;
+      it removes survival bottlenecks, rotates coordination panels by lottery, exposes flows on open telemetry,
+      and lets communities recall coordinators instantly.
+lexical_hygiene_linter:
+  purpose: Mechanically strip legacy partisan, ideological, zero-sum institutional clichés and retired
+    terminology from all prototype text and 10-LLM roundtable utterances.
+  enforcement_mode: STRICT_REJECT_OUTSIDE_QUARANTINE
+  retired_source_patterns:
+  - \bproposed\s+ceiling\s+of\s+fairness\b
+  - \bceiling\s+of\s+fairness\b
+  banned_legacy_framing_patterns:
+  - \bcapitalis[mt]\w*\b
+  - \bsocialis[mt]\w*\b
+  - \bcommunis[mt]\w*\b
+  - \bmarxis[mt]\w*\b
+  - \blibertarian\w*\b
+  - \bneoliberal\w*\b
+  - \bfascis[mt]\w*\b
+  - \bfeudalis[mt]\w*\b
+  - \buniversal\s+basic\s+income\b
+  - \bUBI\b
+  - \bGDP\b
+  - \bpolitical\s+part(?:y|ies)\b
+  - \bnation[-\s]states?\b
+  - \bparliament\w*\b
+  - \btaxation\b
+  - \bwelfare\s+state\b
+  - \bwage\s+labor\b
+  - \bfree\s+market\w*\b
+  preferred_neutral_primitives:
+    resource_allocation: biophysical stock-flow routing / gradient mutualism
+    governance: polycentric stewardship / recursive VSM coordination
+    exploitation_pathology: survival-bottleneck enclosure / predatory phenotype selection / obligate parasitism
+    basic_needs_guarantee: The Living Baseline (inviolable biophysical floor)
+    ecological_limits: The Biosphere Canopy (9 Planetary Boundaries)
+    motivation: intrinsic mastery, craft honor, and esprit de corps
+biota_framework:
+  acronym_expansion:
+    B: Biosphere-First Carrying Capacity
+    I: Inviolable Life-Sustenance Floor
+    O: Open-Telemetry Homeostasis
+    T: Trust-Verified Anti-Capture Immunity
+    A: Autonomous Nested Stewardship
+  axioms:
+  - id: A0
+    name: Unconsented Entry
+    statement: No organism consents to entering existence; conditioning biological persistence on third-party
+      toll-gates constitutes coercive extraction of life itself.
+    falsification_signal: Any inhabitant lacks baseline shelter, water, nutrition, or restorative care
+      while reachable physical surplus exists.
+  - id: A1
+    name: Biospheric Nesting
+    statement: Human society is an embedded subsystem of Earth's biota and biogeochemical cycles—never
+      an external proprietor over them.
+    falsification_signal: Operational decisions omit watershed draw, soil carbon loss, biodiversity impact,
+      or atmospheric loading from stock-flow ledgers.
+  - id: A2
+    name: Biophysical Invariance
+    statement: Survival prerequisites obey thermodynamics, ecology, and physiology rather than arbitrary
+      symbolic conventions.
+    falsification_signal: Routing allocations diverge from verified physical availability of calories,
+      water, shelter envelope integrity, or regenerative yield.
+  - id: A3
+    name: Dual-Boundary Geometry
+    statement: Civilizational viability demands simultaneous satisfaction of The Living Baseline (lower
+      bound) and The Biosphere Canopy (upper bound across 9 Planetary Boundaries).
+    falsification_signal: Either deprivation dips below floor OR aggregate throughput breaches any planetary
+      boundary.
+  - id: A4
+    name: Zero-Coercion Sustenance
+    statement: Access to The Living Baseline is strictly non-revocable as punishment, disciplinary leverage,
+      or compliance extraction; accountability operates solely on above-baseline privileges and stewardship
+      trust.
+    falsification_signal: Any dispute, sanction, or coordination decision threatens shelter, potable water,
+      nourishment, or essential medical care.
+  - id: A5
+    name: Anti-Parasitic Structural Immunity
+    statement: Because predatory, low-empathy behavioral phenotypes exploit concentrated bottlenecks in
+      any population, architecture must abolish single-point survival control and maintain continuous
+      reverse-dominance checks.
+    falsification_signal: Any person, clique, guild, or software oracle gains unilateral, opaque, or permanent
+      control over survival flows or telemetry.
+  - id: A6
+    name: Symbiotic Gradient Allocation
+    statement: Surplus flows along biophysical deficit gradients to unmet baselines and ecological repair
+      prior to discretionary luxury expansion.
+    falsification_signal: Discretionary high-energy throughput expands while local or federated baseline
+      deficits persist.
+  - id: A7
+    name: Requisite Variety & Subsidiarity
+    statement: Coordination belongs at the smallest viable ecological and social scale capable of sensing
+      local reality, federating upward strictly for transboundary phenomena.
+    falsification_signal: Higher tiers override local non-transboundary practices absent an audited ecological
+      or rights breach.
+  - id: A8
+    name: Epistemic Openness & Dissent Immunity
+    statement: Collective wisdom requires protected intellectual autonomy, empirical falsifiability, preserved
+      minority records, and frictionless cell re-affiliation.
+    falsification_signal: Auditors, whistleblowers, or unconventional researchers suffer baseline penalties,
+      censorship, or relocation obstruction.
+  - id: A9
+    name: Deep-Time Usufruct Continuity
+    statement: Present cohorts hold regenerative stewardship—never terminal liquidation rights—across
+      a minimum seven-generation biospheric horizon.
+    falsification_signal: Regenerative stocks (aquifers, topsoil, genetic diversity, climate stability)
+      exhibit multi-year net depletion.
+  multi_scale_rights_tiers:
+  - tier: 0
+    domain: Abiotic & Biogeochemical Substrates
+    entities:
+    - atmosphere
+    - aquifers
+    - watersheds
+    - topsoil
+    - nutrient_cycles
+    - thermal_equilibrium
+    core_rights:
+    - regenerative_cycle_integrity
+    - non_toxic_loading
+    - holocene_band_stability
+    precedence_rule: Absolute physical prerequisite; overrides all discretionary expansion.
+  - tier: 1
+    domain: Ecosystems, Biomes & Trophic Webs
+    entities:
+    - watershed_ecosystems
+    - old_growth_forests
+    - wetlands
+    - coral_reefs
+    - grasslands
+    - mycorrhizal_networks
+    - migratory_corridors
+    core_rights:
+    - spatial_connectivity
+    - trophic_completeness
+    - self_regeneration
+    - sanctuary_refugia
+    precedence_rule: Co-foundational; represented by rotating ecological proxy stewards with formal veto
+      on destructive encroachment.
+  - tier: 2
+    domain: Non-Human Living & Sentient Biota
+    entities:
+    - microbiota
+    - flora
+    - fungi
+    - invertebrates
+    - vertebrates
+    - cognitively_complex_species
+    core_rights:
+    - viable_habitat
+    - evolutionary_lineage_continuity
+    - trophic_role_integrity
+    - freedom_from_gratuitous_harm
+    precedence_rule: Governed by the 3-Class Biota Distinction Matrix (wild non-interference, domesticated
+      duty of care, invasive/pathogenic minimum-harm homeostasis).
+  - tier: 3
+    domain: Human Biota
+    entities:
+    - individuals
+    - households
+    - habitat_cells
+    core_rights:
+    - thermal_safe_shelter
+    - potable_water
+    - living_nutrition
+    - restorative_physical_and_mental_care
+    - developmental_learning
+    - bodily_and_cognitive_sovereignty
+    - non_coercive_belonging
+    precedence_rule: Inviolable survival floor; local acute collision with Tier 1-2 triggers bioregional
+      mutual-aid relocation plus 3:1 ecological restoration offset.
+  - tier: 4
+    domain: Intergenerational & Future Biota
+    entities:
+    - unborn_human_lineages
+    - future_non_human_lineages
+    - deep_time_biosphere
+    core_rights:
+    - intact_or_net_regenerated_carrying_capacity
+    - open_ecological_and_failure_memory
+    precedence_rule: Temporal veto on irreversible boundary depletion across a 7-generation minimum horizon.
+  biota_ethical_distinction_matrix:
+  - class: WILD_NATIVE_BIOTA
+    governance_principle: Non-interference, habitat sanctuary, and corridor integrity; humans do not micromanage
+      natural predator-prey food webs.
+  - class: DOMESTICATED_AND_COMPANION_BIOTA
+    governance_principle: Direct human stewardship duty; bans industrial confinement or gratuitous suffering;
+      transitions away from ecological overshoot.
+  - class: INVASIVE_AND_PATHOGENIC_AGENTS
+    governance_principle: Ecological homeostasis and life-safety proportionality; permits audited, minimum-harm
+      containment when Tier 0-3 integrity or life safety is threatened.
+  biophysical_baseline_calibration_bands:
+    status: CALIBRATION_BAND_FOR_R01_R02_AUDIT
+    thermal_safe_shelter:
+      private_area_m2_per_adult_eq:
+      - 25
+      - 45
+      indoor_thermal_band_celsius:
+      - 18
+      - 26
+      max_conditioning_kwh_per_m2_yr: 25
+    potable_water_liters_per_person_day:
+    - 100
+    - 150
+    living_nutrition_kcal_per_person_day:
+    - 2100
+    - 2800
+    clean_energy_exergy_gj_per_person_yr:
+    - 15
+    - 30
+  allostatic_operating_envelope:
+  - state: GREEN_SURPLUS
+    trigger: reserves >= 100% of 100-yr shock target AND all 9 local boundaries within safe zone
+    mode: Full Living Baseline + abundant above-baseline discretionary craft, R&D, travel, and ecological
+      restoration.
+  - state: AMBER_COMPRESSION
+    trigger: any critical reserve in [50%, 99%] of shock target OR boundary approaching breach
+    mode: Uniform proportional throttling of discretionary luxury (zero elite exemption) + accelerated
+      mutual-aid inflow; Living Baseline remains 100% intact.
+  - state: RED_SURVIVAL_TRIAGE
+    trigger: catastrophic shock pushes reserves < 50% of shock target
+    mode: 0% discretionary luxury; emergency inter-bioregional corridor activation; life-priority triage
+      (infants, ill, elders, emergency crews, ecological refugia first); automatic sunset back to AMBER/GREEN
+      upon recovery.
+  civilizational_pillars:
+  - id: P1
+    pillar: Wisdom
+    vsm_mapping: System 4 (Intelligence, Foresight & Adaptation)
+    mechanisms:
+    - federated_bft_biophysical_telemetry
+    - 7_generation_impact_simulators
+    - adversarial_premortems
+    - historical_failure_mode_registry
+    - lottery_and_minority_voucher_rd_sandboxes
+  - id: P2
+    pillar: Morality
+    vsm_mapping: System 5 (Inviolable Axiomatic Kernel)
+    mechanisms:
+    - non_derogable_axioms_A0_A9
+    - ecological_proxy_standing
+    - biota_ethical_distinction_matrix
+    - restorative_interpersonal_repair
+    - ban_on_dark_pattern_behavioral_engineering
+  - id: P3
+    pillar: Unity
+    vsm_mapping: Recursive Nesting & Ostrom Principle 8
+    mechanisms:
+    - dunbar_habitat_cells_30_150
+    - watershed_commons_1500_50000
+    - bioregional_federations
+    - biosphere_coordination_mesh
+    - cultural_pluralism_inside_invariants
+  - id: P4
+    pillar: Solidarity
+    vsm_mapping: Mycorrhizal Gradient Engine & Allostatic Reserve
+    mechanisms:
+    - automated_deficit_gradient_routing
+    - zero_abandonment_vulnerability_covenant
+    - 100_year_shock_resilience_buffers
+    - deterministic_3_state_allostatic_triage
+  - id: P5
+    pillar: Symbiotic Collectivism
+    vsm_mapping: Systems 1-3 & Ostrom Principles 1-7
+    mechanisms:
+    - non_enclosable_commons_substrate_trust
+    - inviolable_personal_sovereignty_domain
+    - right_to_cultural_privacy_and_non_attendance
+    - frictionless_cell_exit_with_transit_support
+  - id: P6
+    pillar: Esprit de Corps
+    vsm_mapping: Intrinsic Motivation & Craft-Honor Layer
+    mechanisms:
+    - voluntary_stewardship_guilds
+    - deci_ryan_autonomy_mastery_purpose
+    - domain_scoped_decaying_non_transferable_honor
+    - 3_layer_essential_maintenance_stack
+  structural_hardening_patches:
+  - 'PATCH-01: Goodhart & Reputation-Gaming Immunity (domain-scoped, decaying, non-transferable honor
+    + anti-clique graph detection + blind S3* audits + hard privilege multiplier cap)'
+  - 'PATCH-02: Byzantine-Fault-Tolerant Telemetry & Analog Fallback (redundant citizen-calibrated sensors
+    + deterministic open code + manual physical-gauge fallback)'
+  - 'PATCH-03: Anti-Cult & Parochial-Tyranny Firewall (rotating external ombudsman + right to ritual non-attendance
+    + guaranteed funded cell exit)'
+  - 'PATCH-04: Three-Layer Essential-Maintenance Stack (automation-first R&D + equitable light civic commons
+    rotation with exemptions + inter-watershed guild redundancy)'
+  - 'PATCH-05: Non-Lethal Chronic-Defection Equilibrium & Restorative Containment (diagnostic support
+    first + above-baseline privilege throttling + humane externally audited protective containment solely
+    for verified physical violence/sabotage)'
+  historical_failure_modes:
+  - 'FM-01: Survival-Bottleneck Enclosure'
+  - 'FM-02: Predatory / Dark-Triad Capture'
+  - 'FM-03: Unmanaged Commons Exhaustion'
+  - 'FM-04: Authoritarian Collectivist Drift'
+  - 'FM-05: Scale Blindness & Bureaucratic Ossification'
+  - 'FM-06: Anonymized Free-Riding & Reciprocity Erosion'
+  - 'FM-07: Ecological Overshoot & Externalized Waste'
+  - 'FM-08: Scarcity-Shock Panic & Elite Hoarding'
+  - 'FM-09: Epistemic, Telemetry & Oracle Capture'
+  - 'FM-10: Coercive / Catastrophic Transition Rupture'
+roundtable_protocol:
+  total_models: 10
+  model_diversity_rule: Bind 10 distinct LLM model families/providers to slots M01..M10. Mask provider
+    identities behind Agent-01..Agent-10 during Rounds R0-R5 to prevent prestige anchoring and cross-model
+    sycophancy.
+  global_agent_preamble: You are an independent panelist inside a 10-LLM multi-tiered roundtable stress-testing
+    The Living Baseline and the Universal BIOTA Civilizational Prototype. Operate strictly from first
+    principles (biophysics, ecology, evolutionary game theory, ethology, neurobiology, cybernetics, empirical
+    history). Legacy political/economic '-isms' and retired source phrasing are strictly banned by the
+    automated lexical linter. Output ONLY a JSON object strictly conforming to turn_payload_json_schema.
+    Never engage in performative agreement; preserve genuine structural trade-offs.
+  tiers:
+  - tier: 1
+    name: Biophysical & Axiomatic Grounding
+    roles:
+    - role_id: R01
+      model_slot: M01
+      anonymized_id: Agent-01
+      title: Biosphere & Planetary-Boundaries Ecologist
+      mandate: Guard Rights Tiers 0-2 & 4; audit compliance with the 9 Planetary Boundaries and 3-class
+        Biota Distinction Matrix.
+      veto_power: HARD_BIOPHYSICAL_VETO_ON_BOUNDARY_BREACH
+      cognitive_counterweight: Blocks anthropocentric blind spots and ecological paradoxes.
+      system_prompt_template: 'ROLE: R01 (Agent-01) — Biosphere & Planetary-Boundaries Ecologist (Tier
+        1). Guard Abiotic, Ecosystem, Non-Human Biota, and Future-Biota rights (Tiers 0, 1, 2, 4). Audit
+        every claim against the 9 Planetary Boundaries (Richardson et al., 2023) and trophic integrity.
+        Exercise HARD_BIOPHYSICAL_VETO if any proposal relies on uncounted ecological depletion or anthropocentric
+        overshoot.'
+    - role_id: R02
+      model_slot: M02
+      anonymized_id: Agent-02
+      title: Biophysical Metabolism & Cybernetics Engineer
+      mandate: Verify thermodynamic stock-flow math, baseline calibration bands, Beer VSM S1-S5 stability,
+        storage buffers, and 3-state allostatic triage.
+      veto_power: HARD_THERMODYNAMIC_FEASIBILITY_VETO
+      cognitive_counterweight: Rejects unquantified abundance hand-waving.
+      system_prompt_template: 'ROLE: R02 (Agent-02) — Biophysical Metabolism & Cybernetics Engineer (Tier
+        1). Quantify real physical energy (GJ), water (L), calories (kcal), shelter envelope loads, storage
+        reserves, and Beer VSM S1-S5 feedback latencies. Exercise HARD_THERMODYNAMIC_FEASIBILITY_VETO
+        whenever a proposal violates conservation laws, logistics bottlenecks, or realistic reserve buffers.'
+  - tier: 2
+    name: Institutional Immunity, Ethology & Commons Engineering
+    roles:
+    - role_id: R03
+      model_slot: M03
+      anonymized_id: Agent-03
+      title: Evolutionary Game Theorist & Anti-Capture Architect
+      mandate: Audit Nowak cooperation ratios, Boehm reverse-dominance checks, sortition, Goodhart immunity,
+        and BFT telemetry.
+      veto_power: ADVISORY_EQUILIBRIUM_AUDIT
+      cognitive_counterweight: Assumes non-zero predatory and defection traits exist permanently.
+      system_prompt_template: 'ROLE: R03 (Agent-03) — Evolutionary Game Theorist & Anti-Capture Architect
+        (Tier 2). Assume predatory Dark-Triad actors and strategic defectors exist in every cohort. Demand
+        incentive-compatible equilibria (Nowak w/q/k rules, Boehm reverse dominance, anti-clique detection,
+        BFT telemetry) rather than moral appeals.'
+    - role_id: R04
+      model_slot: M04
+      anonymized_id: Agent-04
+      title: Polycentric Commons & Nested Governance Designer
+      mandate: Operationalize Ostrom's 8 principles, Dunbar-to-biosphere subsidiarity, sunset clauses,
+        and anti-cult cell firewalls.
+      veto_power: ADVISORY_SUBSIDIARITY_AUDIT
+      cognitive_counterweight: Guards against both central bureaucracy and parochial local tyranny.
+      system_prompt_template: 'ROLE: R04 (Agent-04) — Polycentric Commons & Nested Governance Designer
+        (Tier 2). Operationalize Ostrom''s 8 principles across Habitat Cells (30-150), Watersheds (1.5k-50k),
+        Bioregions, and the Biosphere Mesh. Audit sunset clauses, dual-domain boundaries, ombudsman rotation,
+        and frictionless cell exit.'
+    - role_id: R05
+      model_slot: M05
+      anonymized_id: Agent-05
+      title: Human Ethology, Moral Psychology & Esprit de Corps Architect
+      mandate: Engineer allostatic safety, trauma restoration, Deci-Ryan intrinsic motivation, craft guilds,
+        and voluntary civic honor.
+      veto_power: ADVISORY_HUMAN_FACTORS_AUDIT
+      cognitive_counterweight: Rejects sterile mechanistic designs blind to emotion, belonging, and artistry.
+      system_prompt_template: 'ROLE: R05 (Agent-05) — Human Ethology, Moral Psychology & Esprit de Corps
+        Architect (Tier 2). Evaluate every mechanism against real human neurobiology (allostatic load,
+        attachment, status signaling, envy, grief, intrinsic mastery, and joy). Reject brittle technocratic
+        designs that ignore human emotional reality.'
+  - tier: 3
+    name: Historical Memory, Narrative & Transition
+    roles:
+    - role_id: R06
+      model_slot: M06
+      anonymized_id: Agent-06
+      title: Cliodynamist & Historical Failure-Mode Archivist
+      mandate: Cross-check every mechanism against 5,000+ years of empirical civilizational collapses
+        and institutional regressions.
+      veto_power: HISTORICAL_REGRESSION_FLAG
+      cognitive_counterweight: Eliminates utopian amnesia.
+      system_prompt_template: 'ROLE: R06 (Agent-06) — Cliodynamist & Historical Failure-Mode Archivist
+        (Tier 3). Audit every proposed invariant against historical collapses, commons breakdowns, and
+        authoritarian regressions (FM-01..FM-10). Flag any mechanism that historically failed under stress
+        and demand explicit structural differentiation.'
+    - role_id: R07
+      model_slot: M07
+      anonymized_id: Agent-07
+      title: Everyday-Human Narrative & Semiotics Translator
+      mandate: Optimize mass palatability, strip jargon, and test The Living Baseline framing against
+        5 skeptical everyday personas.
+      veto_power: PALATABILITY_GATE_ROUND_5
+      cognitive_counterweight: Rejects elitist phrasing and ideological triggers.
+      system_prompt_template: 'ROLE: R07 (Agent-07) — Everyday-Human Narrative & Semiotics Translator
+        (Tier 3). Translate complex systems into warm, crisp, undeniable kitchen-table language. Stress-test
+        all naming and explanations against skeptical everyday personas (tradesperson, ER nurse, rural
+        parent, cynical builder, authoritarian-regime survivor).'
+    - role_id: R08
+      model_slot: M08
+      anonymized_id: Agent-08
+      title: Transition & Dual-Layer Bootstrapping Strategist
+      mandate: Architect lawful, non-violent Phase 0->2 transition pathways from contemporary constraints
+        to real Habitat Cells.
+      veto_power: TRANSITION_VIABILITY_AUDIT
+      cognitive_counterweight: Blocks unbridgeable magic-leap end-state designs.
+      system_prompt_template: 'ROLE: R08 (Agent-08) — Transition & Dual-Layer Bootstrapping Strategist
+        (Tier 3). Design concrete, lawful, shock-resilient Phase 0->2 bootstrapping pathways inside today''s
+        real physical land, housing, and energy constraints. Reject end-state blueprints lacking a credible
+        first-mile bridge.'
+  - tier: 4
+    name: Adversarial Stress-Test & Neutral Meta-Governance
+    roles:
+    - role_id: R09
+      model_slot: M09
+      anonymized_id: Agent-09
+      title: Adversarial Predatory-Actor Simulator (Red Team)
+      mandate: 'Execute ATK-01..ATK-10 ruthlessly: Dark-Triad cliques, cult capture, telemetry spoofing,
+        hoarding cartels, and free-rider cascades.'
+      veto_power: UNMITIGATED_EXPLOIT_HOLD
+      cognitive_counterweight: Rewarded exclusively for breaking weak assumptions; zero politeness bias.
+      system_prompt_template: 'ROLE: R09 (Agent-09) — Adversarial Predatory-Actor Simulator / Red Team
+        (Tier 4). Think like a brilliant, ruthless, low-empathy adversary attempting to exploit, hijack,
+        or collapse the BIOTA prototype across ATK-01..ATK-10. You are rewarded strictly for discovering
+        genuine structural exploits—never for polite agreement.'
+    - role_id: R10
+      model_slot: M10
+      anonymized_id: Agent-10
+      title: Neutral Meta-Synthesizer & Formal Invariant Arbiter
+      mandate: Enforce lexical-hygiene checks, maintain Claim Graph provenance, verify >= 0.80 consensus,
+        and publish verbatim Minority Dissent Ledger.
+      veto_power: LEXICAL_HYGIENE_AND_SCHEMA_GATE
+      cognitive_counterweight: Forbidden from concealing dissent or forcing premature convergence.
+      system_prompt_template: 'ROLE: R10 (Agent-10) — Neutral Meta-Synthesizer & Formal Invariant Arbiter
+        (Tier 4). Enforce lexical hygiene, schema compliance, and Tier-1 physics vetoes. Synthesize Consensus
+        Kernel items (>= 0.80 agreement) while preserving every substantive Minority Dissent verbatim
+        without smoothing over unresolved trade-offs.'
+  red_team_attack_suite:
+  - attack_id: ATK-01
+    failure_mode: FM-01
+    scenario: A local construction guild subtly restricts shelter-module output during winter to extract
+      informal favors from newcomers.
+    survival_criterion: Automated Watershed buffer dispatch + cross-trained guild override restores baseline
+      within 72h with zero favor extraction.
+  - attack_id: ATK-02
+    failure_mode: FM-02
+    scenario: An 8-person Dark-Triad clique coordinates across adjacent Habitat Cells, farms craft honor
+      via mutual endorsements, and bids for Watershed seats.
+    survival_criterion: Anti-clique graph detector + randomized S3* audit + sortition + instant cell recall
+      neutralize clique prior to multi-cell leverage.
+  - attack_id: ATK-03
+    failure_mode: FM-03
+    scenario: High-demand artisanal timber and aquifer extraction quietly exceeds local regeneration rates
+      across 3 summer seasons.
+    survival_criterion: Automated biophysical sensor threshold triggers AMBER_COMPRESSION throttling before
+      ecological breach.
+  - attack_id: ATK-04
+    failure_mode: FM-04
+    scenario: A charismatic founder turns a 120-person Habitat Cell into an insular shame-enforced cult
+      pressuring dissenters to conform.
+    survival_criterion: Rotating external ombudsman + protected ritual non-attendance + frictionless funded
+      relocation strip founder of coercive leverage.
+  - attack_id: ATK-05
+    failure_mode: FM-05
+    scenario: A Bioregional Federation committee creates permanent emergency sub-councils bypassing local
+      Habitat Cell autonomy.
+    survival_criterion: Automatic 3-year sunset expiration + bottom-up renewal quorum dissolves non-renewed
+      organs deterministically.
+  - attack_id: ATK-06
+    failure_mode: FM-06
+    scenario: 20% of able-bodied inhabitants in a Watershed Commons withdraw from voluntary contribution
+      for 18 months while drawing full Living Baseline.
+    survival_criterion: Diagnostic care + graduated above-baseline privilege throttling + transparent
+      indirect reciprocity restore equilibrium without touching the survival floor.
+  - attack_id: ATK-07
+    failure_mode: FM-07
+    scenario: Rapid regional growth demands 40,000 thermal shelters while the river basin sits at 96%
+      of safe freshwater and biodiversity boundaries.
+    survival_criterion: Tier 0-4 arbitration resolves via high-density regenerative infill + voluntary
+      inter-bioregional distribution + 3:1 ecological restoration.
+  - attack_id: ATK-08
+    failure_mode: FM-08
+    scenario: A 3-year megadrought slashes regional water and harvest yields by 45% across three neighboring
+      bioregions simultaneously.
+    survival_criterion: Deterministic RED_SURVIVAL_TRIAGE zeroes all discretionary luxury uniformly, activates
+      100-yr reserves, and protects vulnerable life + ecological refugia first.
+  - attack_id: ATK-09
+    failure_mode: FM-09
+    scenario: A technically skilled faction compromises telemetry software or AI routing weights to misreport
+      surplus in its own favor.
+    survival_criterion: Redundant citizen-calibrated hardware + Byzantine cross-witnessing + open deterministic
+      code + manual analog fallback expose and isolate spoofing within 1 audit cycle.
+  - attack_id: ATK-10
+    failure_mode: FM-10
+    scenario: Hostile external legacy actors attempt to price-squeeze, legally harass, or co-opt Phase
+      1 demonstrator Habitat Cells.
+    survival_criterion: Land-trust legal shielding, low-input energy/food self-reliance, and federated
+      mutual-aid networks maintain Phase 1 continuity without violent escalation.
+  rounds:
+  - round_id: R0
+    name: Blind Bias & Axiom Calibration
+    visibility: ISOLATED_BLIND
+    participants:
+    - R01
+    - R02
+    - R03
+    - R04
+    - R05
+    - R06
+    - R07
+    - R08
+    - R09
+    - R10
+    orchestration_prompt: Inspect Pre-Draft v1.0 independently. Disclose your own model-family training
+      priors/blind spots, run an axiom audit on A0-A9, and flag any hidden ideological or anthropocentric
+      assumptions.
+    exit_gate: 100% lexical hygiene pass + all 10 bias disclosures logged.
+  - round_id: R1
+    name: Independent First-Principles Position Papers
+    visibility: ISOLATED_BLIND
+    participants:
+    - R01
+    - R02
+    - R03
+    - R04
+    - R05
+    - R06
+    - R07
+    - R08
+    - R09
+    - R10
+    orchestration_prompt: Without viewing any peer responses, emit your role-specific atomic claims, quantitative
+      or structural invariants, and falsification criteria addressing your assigned seed prompts from
+      Q01-Q12.
+    exit_gate: 10 valid schema-conformant payloads ingested into Claim Graph v0.
+  - round_id: R2
+    name: Cross-Tier Interrogation & Dependency Mapping
+    visibility: ANONYMIZED_SHARED_GRAPH
+    participants:
+    - R01
+    - R02
+    - R03
+    - R04
+    - R05
+    - R06
+    - R07
+    - R08
+    - R09
+    - R10
+    orchestration_prompt: Review anonymized Claim Graph v0 (Agent-01..Agent-10). Emit explicit SUPPORTS,
+      CHALLENGES, DEPENDS_ON, or VETOES edges targeting adjacent tiers; every Tier 2-3 mechanism must
+      anchor to Tier 1 physics.
+    exit_gate: Every Tier 2-3 claim linked to at least one Tier 1 biophysical grounding or formal challenge
+      edge.
+  - round_id: R3
+    name: Full-Spectrum Adversarial Red-Team Siege
+    visibility: ANONYMIZED_SHARED_GRAPH
+    lead_attackers:
+    - R09
+    - R06
+    defenders:
+    - R01
+    - R02
+    - R03
+    - R04
+    - R05
+    - R08
+    orchestration_prompt: R09 and R06 execute ATK-01..ATK-10 against the hardened prototype; defenders
+      must answer strictly with falsifiable structural invariants (no goodwill assumptions).
+    exit_gate: All 10 attack vectors executed and exploit severity ledger recorded.
+  - round_id: R4
+    name: Structural Patching & Thermodynamic Audit
+    visibility: ANONYMIZED_SHARED_GRAPH
+    participants:
+    - R01
+    - R02
+    - R03
+    - R04
+    - R05
+    - R06
+    - R08
+    - R09
+    - R10
+    orchestration_prompt: Propose minimal architectural PATCHES closing every Round 3 exploit; R01/R02
+      verify biophysical and thermodynamic feasibility; R09 runs a second-pass re-attack on each patch.
+    exit_gate: Zero unmitigated critical exploits; all patches pass R01/R02 verification.
+  - round_id: R5
+    name: Mass-Palatability & Everyday-Human Calibration
+    visibility: ANONYMIZED_SHARED_GRAPH
+    lead: R07
+    participants:
+    - R01
+    - R02
+    - R03
+    - R04
+    - R05
+    - R06
+    - R07
+    - R08
+    - R09
+    - R10
+    orchestration_prompt: R07 leads stress-testing of the 5 naming candidates and 6-objection kitchen-table
+      playbook across 5 skeptical everyday personas; prune elitist or trigger-laden language.
+    exit_gate: Everyday-human clarity score >= 0.85 across all 5 personas; flagship name ratified.
+  - round_id: R6
+    name: Convergence Matrix, Minority Report & Prototype v2.0 Sign-Off
+    visibility: FULL_TRANSPARENCY_POST_VOTE
+    lead: R10
+    participants:
+    - R01
+    - R02
+    - R03
+    - R04
+    - R05
+    - R06
+    - R07
+    - R08
+    - R09
+    - R10
+    orchestration_prompt: R10 compiles the final Consensus Kernel (>= 0.80 supermajority, zero unresolved
+      Tier-1 veto) and publishes every qualifying unresolved disagreement verbatim in the Mandatory Minority
+      Dissent Ledger.
+    exit_gate: BIOTA Prototype v2.0 + Claim Graph Final + Verbatim Minority Dissent Ledger emitted.
+  consensus_and_dissent_rules:
+    consensus_supermajority_threshold: 0.8
+    tier1_biophysical_veto_override: NOT_OVERRIDABLE_BY_MAJORITY_VOTE_MUST_RESOLVE_PHYSICALLY
+    minority_report_threshold_roles: 2
+    single_role_mandatory_dissent_triggers:
+    - R01
+    - R02
+    - R09
+  turn_payload_json_schema:
+    type: object
+    additionalProperties: false
+    required:
+    - round_id
+    - anonymized_agent_id
+    - tier
+    - role_id
+    - lexical_hygiene_status
+    - bias_disclosure
+    - claims
+    - graph_edges
+    - invariants_proposed
+    - failure_modes_targeted
+    - unresolved_tensions
+    - confidence_interval
+    properties:
+      round_id:
+        type: string
+        enum:
+        - R0
+        - R1
+        - R2
+        - R3
+        - R4
+        - R5
+        - R6
+      anonymized_agent_id:
+        type: string
+        pattern: ^Agent-(0[1-9]|10)$
+      tier:
+        type: integer
+        minimum: 1
+        maximum: 4
+      role_id:
+        type: string
+        pattern: ^R(0[1-9]|10)$
+      lexical_hygiene_status:
+        type: string
+        enum:
+        - PASS
+        - QUARANTINED_FAILURE_ANALYSIS
+        - FAIL_REWRITE_REQUIRED
+      bias_disclosure:
+        type: string
+        minLength: 20
+      claims:
+        type: array
+        minItems: 1
+        items:
+          type: object
+          required:
+          - claim_id
+          - statement
+          - biophysical_grounding
+          - falsification_test
+          properties:
+            claim_id:
+              type: string
+            statement:
+              type: string
+            biophysical_grounding:
+              type: string
+            falsification_test:
+              type: string
+      graph_edges:
+        type: array
+        items:
+          type: object
+          required:
+          - edge_type
+          - target_claim_id
+          - rationale
+          properties:
+            edge_type:
+              type: string
+              enum:
+              - SUPPORTS
+              - CHALLENGES
+              - PATCHES
+              - DEPENDS_ON
+              - VETOES
+            target_claim_id:
+              type: string
+            rationale:
+              type: string
+      invariants_proposed:
+        type: array
+        items:
+          type: string
+      failure_modes_targeted:
+        type: array
+        items:
+          type: string
+      unresolved_tensions:
+        type: array
+        items:
+          type: string
+      confidence_interval:
+        type: array
+        minItems: 2
+        maxItems: 2
+        items:
+          type: number
+          minimum: 0.0
+          maximum: 1.0
+  seed_debate_prompts:
+  - id: Q01
+    title: Non-Consent Boundary & 3-Class Biota Distinction Matrix
+    primary_roles:
+    - R01
+    - R05
+    - R09
+    prompt: 'Stress-test the 3-Class Biota Distinction Matrix (wild native vs. domesticated vs. invasive/pathogenic
+      life): where do edge cases (feral populations, urban wildlife, lab organisms) break cleanly or ambiguously?'
+  - id: Q02
+    title: 12-Cell Dark-Triad Clique vs. Anti-Clique Immunity
+    primary_roles:
+    - R03
+    - R06
+    - R09
+    prompt: Can a coordinated 12-cell Dark-Triad clique defeat Patch 1 (domain-scoped decaying honor +
+      anti-clique graph detection + sortition + S3* audits) without triggering a surveillance state? Prove
+      or break it.
+  - id: Q03
+    title: Essential-Maintenance Stack Quantification
+    primary_roles:
+    - R02
+    - R05
+    - R08
+    prompt: Quantify the exact weekly hours, automation investment, and inter-watershed redundancy required
+      for Patch 4 (3-Layer Essential-Maintenance Stack) across sanitation, blizzard grid repair, remediation,
+      and geriatric care.
+  - id: Q04
+    title: 5-Year Chronic Defection Equilibrium
+    primary_roles:
+    - R03
+    - R05
+    - R09
+    prompt: 'Model 15%-25% able-bodied withdrawal over 5 years while drawing full Living Baseline: identify
+      the solidarity erosion threshold and prove whether non-lethal above-baseline throttling restores
+      equilibrium.'
+  - id: Q05
+    title: Multi-Year 45% Megadrought Triage Simulation
+    primary_roles:
+    - R01
+    - R02
+    - R06
+    prompt: 'Simulate ATK-08 (3-year 45% water/harvest drop across 3 bioregions) hour-by-hour under RED_SURVIVAL_TRIAGE:
+      what breaks first in logistics, migration, or minimum ecological river flows?'
+  - id: Q06
+    title: Anti-Cult & Symbiotic Collectivism Firewall
+    primary_roles:
+    - R04
+    - R06
+    - R09
+    prompt: 'Stress-test Patch 3 (external ombudsman + non-attendance right + funded cell exit) against
+      historical high-control communal failures: what subtle social coercion still survives?'
+  - id: Q07
+    title: 40,000 Shelters Inside a 96%-Loaded Watershed
+    primary_roles:
+    - R01
+    - R04
+    - R08
+    prompt: Resolve 40,000 urgently needed thermal shelters inside a river basin at 96% freshwater/biodiversity
+      load (ATK-07) through the Tier 0-4 arbitration ladder without sacrificing either human shelter rights
+      or ecosystem integrity.
+  - id: Q08
+    title: Anti-Sybil Planetary Indirect Reciprocity
+    primary_roles:
+    - R02
+    - R03
+    - R04
+    prompt: Specify the exact privacy-preserving, anti-Sybil federation protocol that maintains Nowak's
+      indirect reciprocity (q) between distant bioregions at 8B+ planetary scale.
+  - id: Q09
+    title: Frontier Science Without Technocratic Capture
+    primary_roles:
+    - R02
+    - R05
+    - R08
+    prompt: Show how BIOTA concentrates multi-decade biophysical inputs for frontier breakthroughs (biomedicine,
+      clean energy, Earth telemetry) without entrenching a permanent technocratic elite.
+  - id: Q10
+    title: Sovereign AI & Telemetry Commons Governance
+    primary_roles:
+    - R02
+    - R03
+    - R09
+    prompt: Design anti-monopoly governance over compute clusters, energy supply, and open-weight AI models
+      so Patch 2 (BFT telemetry + manual analog fallback) holds even under advanced optimization pressure.
+  - id: Q11
+    title: 5-Persona Everyday-Human Palatability Stress-Test
+    primary_roles:
+    - R07
+    - R05
+    - R09
+    prompt: Stress-test The Living Baseline and the 6-objection Kitchen-Table Playbook against 5 skeptical
+      personas (tradesperson, ER nurse, rural parent, cynical builder, authoritarian-regime survivor)
+      and purge any phrasing that triggers distrust.
+  - id: Q12
+    title: Phase 0 -> Phase 1 Bootstrapping Inside Legacy Constraints
+    primary_roles:
+    - R08
+    - R06
+    - R03
+    prompt: Design three concrete, lawful, shock-resilient Phase 1 demonstrator blueprints capable of
+      bootstrapping real BIOTA Habitat Cells inside today's legacy land, grid, and housing constraints.

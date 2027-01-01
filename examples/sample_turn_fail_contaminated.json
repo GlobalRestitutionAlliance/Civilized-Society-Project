@@ -1,0 +1,21 @@
+{
+  "round_id": "R1",
+  "anonymized_agent_id": "Agent-09",
+  "tier": 4,
+  "role_id": "R09",
+  "lexical_hygiene_status": "PASS",
+  "bias_disclosure": "Testing automated contamination rejection for legacy ideological phrasing and retired source terms.",
+  "claims": [
+    {
+      "claim_id": "C-R09-TEST",
+      "statement": "The Proposed Ceiling of Fairness sounds like UBI funded by taxation inside a nation-state replacing capitalism with socialism.",
+      "biophysical_grounding": "Intentional negative smoke-test fixture.",
+      "falsification_test": "Linter must reject with exit code 2."
+    }
+  ],
+  "graph_edges": [],
+  "invariants_proposed": [],
+  "failure_modes_targeted": ["FM-01"],
+  "unresolved_tensions": [],
+  "confidence_interval": [0.5, 0.9]
+}
