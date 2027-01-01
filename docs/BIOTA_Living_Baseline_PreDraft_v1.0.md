@@ -242,20 +242,21 @@ The following five structural patches address the highest-severity adversarial e
 
 ```mermaid
 stateDiagram-v2
+    state "R0 - Blind Bias & Axiom Calibration (All 10 models disclose priors & audit A0-A9)" as R0
+    state "R1 - Blind Independent Position Papers (Simultaneous isolated drafts, zero peer visibility)" as R1
+    state "R2 - Cross-Tier Interrogation & Claim-Graph Wiring (SUPPORTS / CHALLENGES / DEPENDS_ON / VETOES)" as R2
+    state "R3 - Full-Spectrum Adversarial Red-Team Siege (R09 + R06 execute ATK-01..ATK-10)" as R3
+    state "R4 - Structural Patching & Thermodynamic Audit (Tiers 1-3 patch, R01/R02 verify physics, R09 re-attacks)" as R4
+    state "R5 - Everyday-Human Palatability Calibration (R07 + panel test naming & 5 skeptical personas)" as R5
+    state "R6 - Convergence Matrix & Mandatory Minority Report (R10 emits Prototype v2.0 + Dissent Ledger)" as R6
+
     [*] --> R0: Load v1.0 Spec + Run Lexical Linter
-    R0: R0 — Blind Bias & Axiom Calibration\n(All 10 models disclose training priors & audit A0–A9)
     R0 --> R1: 100% Lint Pass + Disclosures Logged
-    R1: R1 — Blind Independent Position Papers\n(Simultaneous isolated drafts; zero peer visibility)
     R1 --> R2: Mask Providers as Agent-01..10
-    R2: R2 — Cross-Tier Interrogation & Claim-Graph Wiring\n(Structured SUPPORTS / CHALLENGES / DEPENDS_ON / VETOES)
-    R2 --> R3: Every Tier 2–3 Claim Linked to Tier 1 Physics
-    R3: R3 — Full-Spectrum Adversarial Red-Team Siege\n(R09 + R06 execute ATK-01..ATK-10 against prototype)
+    R2 --> R3: Every Tier 2-3 Claim Linked to Tier 1 Physics
     R3 --> R4: All Exploits & Severity Scores Logged
-    R4: R4 — Structural Patching & Thermodynamic Audit\n(Tiers 1–3 patch breaches; R01/R02 verify physics; R09 re-attacks)
     R4 --> R5: Zero Unmitigated Critical Exploits
-    R5: R5 — Everyday-Human Palatability Calibration\n(R07 + panel test naming & 5 skeptical public personas)
     R5 --> R6: Public Clarity Score >= 0.85
-    R6: R6 — Convergence Matrix & Mandatory Minority Report\n(R10 emits BIOTA Prototype v2.0 + Verbatim Dissent Ledger)
     R6 --> [*]
 ```
 
