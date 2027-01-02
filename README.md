@@ -55,29 +55,38 @@ flowchart TD
 
 | Path | Description |
 | :--- | :--- |
-| [`docs/BIOTA_Living_Baseline_PreDraft_v1.0.md`](docs/BIOTA_Living_Baseline_PreDraft_v1.0.md) | Complete human-readable **Pre-Draft v1.0** charter: marketable naming suite, 6-objection Kitchen-Table Reframing Playbook, formal BIOTA axioms (`A0`–`A9`), 5-tier all-life rights matrix, 3-class Biota Ethical Distinction Matrix, quantitative biophysical calibration bands, 3-state Allostatic Operating Envelope, 5 anti-capture patches, and the 10-LLM roundtable specification. |
-| [`spec/biota_roundtable_spec.v1.0.json`](spec/biota_roundtable_spec.v1.0.json) | Machine-readable JSON Schema & full orchestration spec: 4 tiers × 10 roles (`R01`–`R10`) with injectable system prompts, 7 rounds (`R0`–`R6`) with orchestration prompts, 10 Red-Team attack vectors (`ATK-01`–`ATK-10`), 12 high-voltage seed prompts (`Q01`–`Q12`), strict `turn_payload_json_schema`, and lexical-hygiene linter patterns. |
-| [`spec/biota_roundtable_spec.v1.0.yaml`](spec/biota_roundtable_spec.v1.0.yaml) | Verified semantic YAML mirror of the JSON orchestration spec. |
-| [`tools/validate_biota_spec.py`](tools/validate_biota_spec.py) | Portable Python validator & runtime CLI gatekeeper (`--lint-turn`) enforcing schema compliance and zero ideological contamination across all 10 LLM agents. |
+| [`docs/BIOTA_Living_Baseline_v1.1.md`](docs/BIOTA_Living_Baseline_v1.1.md) | Canonical **v1.1** charter: **The Living Baseline** naming suite, 6-objection Kitchen-Table Reframing Playbook, axioms `A0`–`A9`, 5-tier all-life rights matrix, 3-class Biota Distinction Matrix, climate/metabolic/disability adaptive calibration formulas, 3-state Allostatic Envelope, **`PATCH-01`–`PATCH-06`** (incl. AI/compute/weight sovereignty), pre-seeded **Minority Dissent Ledger (`MD-01`–`MD-05`)**, and 10-LLM roundtable spec. |
+| [`docs/12_Month_Transition_and_Global_Mesh_Plan.md`](docs/12_Month_Transition_and_Global_Mesh_Plan.md) | Month-by-month **12-Month Transition & Global Biosphere Coordination Mesh Plan**: quarterly go/no-go telemetry gates (`G1`–`G4`), dual-layer cutover, rollback triggers, non-transitioned neighbor adapters, and the **90-day uninterrupted stability clock** required before dissolving legacy apparatuses. |
+| [`docs/BIOTA_Living_Baseline_PreDraft_v1.0.md`](docs/BIOTA_Living_Baseline_PreDraft_v1.0.md) | Archived historical `v1.0` baseline. |
+| [`spec/biota_roundtable_spec.v1.1.json`](spec/biota_roundtable_spec.v1.1.json) | Canonical machine-readable JSON Schema & orchestration spec (`4` tiers × `10` roles, `7` rounds, `ATK-01`–`ATK-12`, `Q01`–`Q13`, transition gates, adaptive calibration, AI sovereignty, upgraded lexical-hygiene & quarantine rules). |
+| [`spec/biota_roundtable_spec.v1.1.yaml`](spec/biota_roundtable_spec.v1.1.yaml) | Verified semantic YAML mirror of the `v1.1` JSON spec. |
+| [`tools/validate_biota_spec.py`](tools/validate_biota_spec.py) | Hardened portable Python validator & `--lint-turn` CLI (`--check-only`, `--claim-graph`, Unicode NFKC/`Cf`/homoglyph folding, cross-field binding, semantic-smuggling checks, working quarantine lane, leak scan). |
+| [`tests/test_validator_adversarial.py`](tests/test_validator_adversarial.py) | Automated regression suite covering all adversarial probes (`T0`, `T3`–`T16`) including `python -O` read-only safety. |
 | [`examples/sample_turn_pass.json`](examples/sample_turn_pass.json) | Clean passing agent turn fixture (`exit 0` → `PASS_ADMIT_TO_CLAIM_GRAPH`). |
 | [`examples/sample_turn_fail_contaminated.json`](examples/sample_turn_fail_contaminated.json) | Intentionally contaminated fixture proving automated rejection (`exit 2` → `FAIL_REWRITE_REQUIRED`). |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Roundtable participation guidelines, lexical-hygiene rules, and minority-dissent preservation invariants. |
-| [`CITATION.cff`](CITATION.cff) | Machine-readable citation metadata for researchers and AI indexing. |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Roundtable participation guidelines, lexical-hygiene & quarantine rules, and minority-dissent invariants. |
+| [`CITATION.cff`](CITATION.cff) | Machine-readable citation metadata (`v1.1.0`, `CC-BY-NC-SA-4.0`). |
 
 ---
 
-## Quickstart: Validate the Spec & Lint Live LLM Turns
+## Quickstart: Validate the Spec, Run Adversarial Probes & Lint Live LLM Turns
 
 Requires Python `3.10+` (`pyyaml` recommended for YAML mirror round-trip checks):
 
 ```bash
-# 1. Run full structural integrity, YAML parity, and zero-contamination audit
+# 1. Regenerate YAML mirror + run full structural, contamination, and leak audit
 python tools/validate_biota_spec.py
 
-# 2. Gate a clean LLM roundtable turn (expects exit 0: PASS_ADMIT_TO_CLAIM_GRAPH)
+# 2. Read-only audit check (never modifies files)
+python -O tools/validate_biota_spec.py --check-only
+
+# 3. Run all adversarial validator regression tests (T0, T3-T16)
+python tests/test_validator_adversarial.py
+
+# 4. Gate a clean LLM roundtable turn (expects exit 0: PASS_ADMIT_TO_CLAIM_GRAPH)
 python tools/validate_biota_spec.py --lint-turn examples/sample_turn_pass.json
 
-# 3. Verify automated contamination rejection (expects exit 2: FAIL_REWRITE_REQUIRED)
+# 5. Verify automated contamination rejection (expects exit 2: FAIL_REWRITE_REQUIRED)
 python tools/validate_biota_spec.py --lint-turn examples/sample_turn_fail_contaminated.json
 ```
 

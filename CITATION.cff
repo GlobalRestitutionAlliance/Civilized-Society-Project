@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you reference The Living Baseline, the Universal BIOTA Framework, or the 10-LLM Roundtable Protocol, please cite this repository."
 title: "Civilized Society Project: The Living Baseline & Universal BIOTA Civilizational Prototype"
-version: "1.0.0"
+version: "1.1.0"
 license: CC-BY-NC-SA-4.0
-date-released: "2027-01-01"
+date-released: "2027-01-02"
 repository-code: "https://github.com/GlobalRestitutionAlliance/Civilized-Society-Project"
 keywords:
   - civilized-society

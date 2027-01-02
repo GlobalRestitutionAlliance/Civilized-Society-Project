@@ -10,6 +10,7 @@ This repository serves as a neutral, bias-stripped research and engineering foun
 4. **No Private or Local-Only Leaks:** Never commit personal filesystem paths, credentials, API keys, or non-public personal identifiers.
 5. **Run Verification Before Opening a PR:**
    ```bash
-   python tools/validate_biota_spec.py
+   python tools/validate_biota_spec.py --check-only
+   python tests/test_validator_adversarial.py
    python tools/validate_biota_spec.py --lint-turn examples/sample_turn_pass.json
    ```
